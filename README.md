@@ -1,8 +1,8 @@
 # BADAI ENGINE — the storm is your engine: climb inside the squall, glide out ahead of it
 
-![make.fun](https://img.shields.io/badge/make.fun-best--flight--game-blue)
-![offline](https://img.shields.io/badge/offline-desktop%20browser-green)
-![license](https://img.shields.io/badge/license-MIT-yellow)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/0xidan/badai-engine/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/0xidan/badai-engine/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 A complete original flight game for make.fun's best-flight-game bounty
 (best-flight-game-20261220-1200). Chase view over a storm archipelago,
